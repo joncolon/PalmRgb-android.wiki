@@ -1,6 +1,6 @@
 **Step 1: Install "Raspbian Operating System" on "Raspberry Pi"**
 
-`For the step 1 we are going to use the following components:`
+`For step 1 we are going to use the following components:`
 
 * Raspberry Pi
 * Rasbian Stretch with Desktop file
